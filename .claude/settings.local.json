@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew list:*)",
+      "Bash(echo \"PATH=$PATH\")",
+      "Bash(source:*)"
+    ]
+  }
+}
